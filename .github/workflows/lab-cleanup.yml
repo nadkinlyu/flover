@@ -1,0 +1,22 @@
+name: Lab Cleanup
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - ".github/workflows/lab-cleanup.yml"
+      - ".github/scripts/lab-cleanup.mjs"
+
+permissions:
+  issues: write
+
+jobs:
+  cleanup:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Close duplicates and fix issue metadata
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+        run: node .github/scripts/lab-cleanup.mjs
