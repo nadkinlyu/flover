@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="380" viewBox="0 0 900 380">
+<rect width="100%" height="100%" fill="#fbf8f4"/>
+<text x="24" y="36" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="700" fill="#3b2a1a">Gantt — educational CPM schedule</text>
+<text x="24" y="58" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#6b5644">Day scale 0–7; critical bars highlighted. Not computed by GitHub.</text>
+<line x1="200" y1="70" x2="200" y2="330" stroke="#e0d4c6" />
+<text x="204" y="62" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#6b5644">D0</text>
+<line x1="280" y1="70" x2="280" y2="330" stroke="#e0d4c6" />
+<text x="284" y="62" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#6b5644">D1</text>
+<line x1="360" y1="70" x2="360" y2="330" stroke="#e0d4c6" />
+<text x="364" y="62" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#6b5644">D2</text>
+<line x1="440" y1="70" x2="440" y2="330" stroke="#e0d4c6" />
+<text x="444" y="62" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#6b5644">D3</text>
+<line x1="520" y1="70" x2="520" y2="330" stroke="#e0d4c6" />
+<text x="524" y="62" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#6b5644">D4</text>
+<line x1="600" y1="70" x2="600" y2="330" stroke="#e0d4c6" />
+<text x="604" y="62" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#6b5644">D5</text>
+<line x1="680" y1="70" x2="680" y2="330" stroke="#e0d4c6" />
+<text x="684" y="62" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#6b5644">D6</text>
+<line x1="760" y1="70" x2="760" y2="330" stroke="#e0d4c6" />
+<text x="764" y="62" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#6b5644">D7</text>
+<text x="24" y="108" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#3b2a1a">A Requirements</text>
+<rect x="200" y="90" width="154" height="28" rx="6" fill="#c45c26"/>
+<text x="208" y="109" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#fff">0–2</text>
+<text x="24" y="156" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#3b2a1a">B Architecture</text>
+<rect x="360" y="138" width="154" height="28" rx="6" fill="#c45c26"/>
+<text x="368" y="157" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#fff">2–4</text>
+<text x="24" y="204" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#3b2a1a">C UI mock</text>
+<rect x="360" y="186" width="74" height="28" rx="6" fill="#7a9eb8"/>
+<text x="368" y="205" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#fff">2–3</text>
+<text x="24" y="252" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#3b2a1a">D Build</text>
+<rect x="520" y="234" width="154" height="28" rx="6" fill="#c45c26"/>
+<text x="528" y="253" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#fff">4–6</text>
+<text x="24" y="300" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#3b2a1a">E Test</text>
+<rect x="680" y="282" width="74" height="28" rx="6" fill="#c45c26"/>
+<text x="688" y="301" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#fff">6–7</text>
+</svg>
