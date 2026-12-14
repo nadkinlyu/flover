@@ -44,8 +44,12 @@ python3 -m http.server 8080
 
 ### Демо онлайн
 
-Если включены GitHub Pages: https://nadkinlyu.github.io/flover/  
-Иначе — локальный запуск (см. выше).
+GitHub Pages: https://nadkinlyu.github.io/flover/  
+(HTTP 200; workflow `.github/workflows/pages.yml`)
+
+### Учебные материалы (6 ЛР)
+
+Единая навигация: [`educational/README.md`](educational/README.md) · глоссарий [`educational/glossary-ru.md`](educational/glossary-ru.md) · заочные ЛР 4–6 [`educational/zaochniki/`](educational/zaochniki/).
 
 ---
 

@@ -32,9 +32,10 @@
 
 | Цикл | Issue | PR | Итог |
 |------|-------|----|------|
-| 1 | [#62](https://github.com/nadkinlyu/flover/issues/62) orchid emoji | [#65](https://github.com/nadkinlyu/flover/pull/65) | merged |
-| 2 | [#63](https://github.com/nadkinlyu/flover/issues/63) phone validation | [#66](https://github.com/nadkinlyu/flover/pull/66) | merged |
-| CR | [#64](https://github.com/nadkinlyu/flover/issues/64) Pages | workflow `pages.yml` | owner enable Pages |
+| 1 | [#62](https://github.com/nadkinlyu/flover/issues/62) orchid emoji | [#65](https://github.com/nadkinlyu/flover/pull/65) | **merged** (green) |
+| 2 | [#63](https://github.com/nadkinlyu/flover/issues/63) phone validation | [#66](https://github.com/nadkinlyu/flover/pull/66) | **merged** (green) |
+| CR | [#64](https://github.com/nadkinlyu/flover/issues/64) Pages | `pages.yml` + deploy | site **HTTP 200** |
+| Audit | [#73](https://github.com/nadkinlyu/flover/issues/73) final pack | audit PR | docs/screens |
 
 | Рисунок | Файл | Что показывает |
 |---------|------|----------------|
@@ -48,9 +49,12 @@
 | Рисунок 8 | `screenshots/08-actions-workflows.png` | Actions workflows |
 | Рисунок 9 | `screenshots/09-actions-run.png` | Успешный / актуальный run |
 | Рисунок 10 | `screenshots/10-performance.png` | performance.md |
-| Рисунок 11 | `screenshots/11-risk-register-view.png` | Project Risk Register (или gap) |
-| Рисунок 12 | `screenshots/12-pages.png` | Pages / Settings gap |
-| Рисунок 13 | `diagrams/delivery-flow.png` | Схема поставки |
+| Рисунок 11 | `screenshots/11-risk-register-view.png` | Project Risk Register (**needs-owner**) |
+| Рисунок 12 | `screenshots/12-pages.png` | Pages live catalog (HTTP 200) |
+| Рисунок 13 | `screenshots/13-catalog.png` | Каталог на Pages |
+| Рисунок 14 | `screenshots/14-product.png` | Карточка товара |
+| Рисунок 15 | `screenshots/15-cart.png` | Корзина с позицией |
+| Рисунок 16 | `diagrams/delivery-flow.png` | Схема поставки |
 
 Документы: [`risk-register.md`](../../../docs/risk-register.md), [`change-register.md`](../../../docs/change-register.md), [`performance.md`](../../../docs/performance.md).
 
