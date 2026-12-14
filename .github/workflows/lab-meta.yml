@@ -1,0 +1,17 @@
+name: Lab Repo Meta
+on:
+  workflow_dispatch:
+  push:
+    paths: [".github/workflows/lab-meta.yml", ".github/scripts/lab-meta.mjs"]
+permissions:
+  contents: write
+jobs:
+  meta:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Update repo description
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+        run: node .github/scripts/lab-meta.mjs

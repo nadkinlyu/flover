@@ -98,23 +98,32 @@ flover/
 
 У каждой issue есть **Acceptance Criteria**.
 
-### Project Board
+### Project Board (создать вручную под аккаунтом nadkinlyu)
 
-Доска со статусами: **Backlog / Todo / In Progress / Review / Done**.
+Cloud Agent / `cursor[bot]` **не может** создать Projects v2 (нет scope `project`).  
+Сделайте один раз в UI (English):
 
-**Ссылка на Project:** см. раздел *Projects* репозитория или организацию пользователя  
-`https://github.com/users/nadkinlyu/projects` (конкретный номер появится после создания доски).
+1. Откройте https://github.com/nadkinlyu/flover → вкладка **Projects** → **New project**  
+   или https://github.com/users/nadkinlyu/projects?query=is%3Aopen → **New project**
+2. Название: `Flower Shop Lab Board`
+3. Шаблон Board; статусы колонок: **Backlog / Todo / In progress / Review / Done**
+4. Link repository `nadkinlyu/flover`, добавьте Issues `#2 #3 #5 #7 #9`
+5. Custom fields (Settings → Fields):
+   - **AI Role** (Single select): Analyst, Architect, Developer, QA, PM  
+   - **Priority** (Single select): P0, P1, P2, P3
+6. Вставьте URL доски сюда после создания: `_TBD — https://github.com/users/nadkinlyu/projects/N_`
 
-### Кастомные поля (заполнить вручную при необходимости)
+### Issues (открытые, milestone Initiation and Planning)
 
-На доске Project (Projects v2) добавьте поля:
+| # | Title | Labels |
+|---|-------|--------|
+| [#2](https://github.com/nadkinlyu/flover/issues/2) | Domain study: flower e-commerce context | analysis, management |
+| [#3](https://github.com/nadkinlyu/flover/issues/3) | Define project goals and success criteria | management |
+| [#5](https://github.com/nadkinlyu/flover/issues/5) | Team roles and RACI draft | management, analysis |
+| [#7](https://github.com/nadkinlyu/flover/issues/7) | Draft requirements and user stories | analysis, development |
+| [#9](https://github.com/nadkinlyu/flover/issues/9) | MVP delivery plan and board setup | management, architecture |
 
-| Field | Type | Пример значений |
-|-------|------|-----------------|
-| **AI Role** | Single select | Analyst, Architect, Developer, QA, PM |
-| **Priority** | Single select | P0, P1, P2, P3 |
-
-Через integration-токен Cloud Agent эти поля и саму доску создать нельзя — только вручную или с PAT с scope `project`.
+**Milestone:** [Initiation and Planning](https://github.com/nadkinlyu/flover/milestone/1)
 
 ---
 
