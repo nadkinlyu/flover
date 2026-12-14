@@ -8,6 +8,7 @@
 | Объект | URL |
 |--------|-----|
 | Repo | https://github.com/nadkinlyu/flover |
+| PR pack | https://github.com/nadkinlyu/flover/pull/72 |
 | Pack | https://github.com/nadkinlyu/flover/tree/cursor/zaochniki-labs-46-78af/educational/zaochniki |
 | Manifest (raw) | https://raw.githubusercontent.com/nadkinlyu/flover/cursor/zaochniki-labs-46-78af/educational/zaochniki/screenshot-manifest.csv |
 | Audit | https://github.com/nadkinlyu/flover/blob/cursor/zaochniki-labs-46-78af/educational/zaochniki/audit-report.md |

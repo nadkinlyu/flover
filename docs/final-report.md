@@ -24,7 +24,7 @@
 | Links | https://github.com/nadkinlyu/flover/blob/cursor/zaochniki-labs-46-78af/educational/zaochniki/links.md |
 | Project | https://github.com/users/nadkinlyu/projects/1 |
 | PR educational (очники, не трогать) | https://github.com/nadkinlyu/flover/pull/14 |
-| PR заочники | https://github.com/nadkinlyu/flover/compare/main...cursor/zaochniki-labs-46-78af (открывается ManagePullRequest) |
+| PR заочники | https://github.com/nadkinlyu/flover/pull/72 |
 | Demo PRs | https://github.com/nadkinlyu/flover/pull/65 · https://github.com/nadkinlyu/flover/pull/66 (merged) |
 | Release | https://github.com/nadkinlyu/flover/releases/tag/v1.0.0-rc.1 |
 | Pages | https://nadkinlyu.github.io/flover/ _(404 до enable владельцем)_ |
