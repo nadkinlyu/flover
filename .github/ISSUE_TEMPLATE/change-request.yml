@@ -1,0 +1,67 @@
+name: Change request
+description: Запрос на изменение содержания, срока или бюджета (учебный CR)
+title: "[CR] "
+labels: ["enhancement", "risk"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Change Request** — изменение согласованного объёма/сроков/ресурсов.
+        Не путать с обычной задачей: CR проходит оценку влияния и решение руководителя.
+  - type: input
+    id: cr_id
+    attributes:
+      label: CR ID
+      description: Идентификатор в change-register.md (например CR-003)
+      placeholder: CR-00X
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: Предлагаемое изменение
+    validations:
+      required: true
+  - type: textarea
+    id: reason
+    attributes:
+      label: Обоснование / триггер
+      description: Запрос заказчика, риск, дефект, ограничение
+    validations:
+      required: true
+  - type: textarea
+    id: impact
+    attributes:
+      label: Оценка влияния
+      description: Scope / Schedule / Cost / Quality / Risks
+      placeholder: |
+        Scope: …
+        Schedule: …
+        Cost: …
+        Quality: …
+        Risks: …
+    validations:
+      required: true
+  - type: dropdown
+    id: decision
+    attributes:
+      label: Решение руководителя (черновик)
+      options:
+        - Pending
+        - Approved
+        - Approved with conditions
+        - Rejected
+        - Deferred
+      default: 0
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Критерии закрытия CR
+      placeholder: |
+        - [ ] Запись в docs/change-register.md
+        - [ ] Связанные Issues/PR обновлены
+        - [ ] Решение отражено в decisions.md при необходимости
+    validations:
+      required: true

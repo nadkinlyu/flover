@@ -1,0 +1,59 @@
+name: Задача
+description: Учебная или продуктовая задача с критериями приёмки
+title: "[Task] "
+labels: ["enhancement", "management"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Шаблон **задачи** для курса Project Management (Flover).
+        Руководитель формулирует цель; ИИ-исполнитель выполняет в отдельной ветке.
+  - type: textarea
+    id: context
+    attributes:
+      label: Контекст
+      description: Зачем нужна работа и на какой артефакт влияет
+      placeholder: Например, обновить communication-plan.md перед защитой ЛР4
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Объём работ
+      description: Что входит / что не входит
+      placeholder: |
+        Входит:
+        - …
+        Не входит:
+        - …
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Критерии приёмки
+      description: Проверяемые условия Done
+      placeholder: |
+        - [ ] Файл добавлен/обновлён в docs/
+        - [ ] Ссылка есть в educational/zaochniki/links.md
+        - [ ] Руководитель оставил review-комментарий
+    validations:
+      required: true
+  - type: dropdown
+    id: ai_role
+    attributes:
+      label: AI Role
+      options:
+        - Analyst
+        - Architect
+        - Developer
+        - Tester
+        - DevOps
+        - Reviewer
+    validations:
+      required: true
+  - type: input
+    id: estimate
+    attributes:
+      label: Estimated time (минуты)
+      placeholder: "45"

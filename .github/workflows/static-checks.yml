@@ -1,0 +1,40 @@
+name: Flover Static Checks
+
+on:
+  push:
+    branches: [main, "cursor/**"]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Required files exist
+        run: |
+          set -euo pipefail
+          for f in index.html product.html cart.html css/styles.css js/data.js js/cart.js js/app.js AGENTS.md; do
+            test -f "$f" || { echo "Missing $f"; exit 1; }
+          done
+          test -d .github/ISSUE_TEMPLATE
+          echo "OK: core shop + AGENTS + templates present"
+
+      - name: HTML/JS sanity (no secrets patterns)
+        run: |
+          set -euo pipefail
+          if grep -RInE 'ghp_[A-Za-z0-9]+|github_pat_[A-Za-z0-9_]+|AKIA[0-9A-Z]{16}' \
+            --include='*.js' --include='*.html' --include='*.md' --include='*.yml' .; then
+            echo "Possible secret pattern found" >&2
+            exit 1
+          fi
+          # Prefer real emoji in catalog data (educational regression signal)
+          if grep -n 'emoji: "orchid"' js/data.js; then
+            echo "::warning::Orchid emoji placeholder still in js/data.js — track via bug Issue/PR"
+          fi
+          echo "OK: sanity checks"
