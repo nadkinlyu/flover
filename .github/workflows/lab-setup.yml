@@ -1,0 +1,25 @@
+name: Lab GitHub Setup
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - ".github/workflows/lab-setup.yml"
+      - ".github/scripts/lab-setup.mjs"
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  setup:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Create labels, milestone, issues
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+        run: node .github/scripts/lab-setup.mjs
