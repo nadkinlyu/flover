@@ -14,23 +14,23 @@
 
 | # | Критерий | Evidencе | Статус |
 |---|----------|----------|--------|
-| A1 | Каталог показывает товары и фильтр категорий | S1 | Pending |
-| A2 | Карточка товара открывается по `id` | S2 | Pending |
-| A3 | Корзина сохраняется между перезагрузками | S2 | Pending |
-| A4 | Checkout создаёт учебный номер заказа и чистит корзину | S3 | Pending |
-| A5 | Нет Blocker-дефектов | Issues | Pending |
-| A6 | Известные Low задокументированы в релизе | Release notes | Pending |
+| A1 | Каталог показывает товары и фильтр категорий | S1 | Ready for human sign-off |
+| A2 | Карточка товара открывается по `id` | S2 | Ready for human sign-off |
+| A3 | Корзина сохраняется между перезагрузками | S2 | Ready for human sign-off |
+| A4 | Checkout создаёт учебный номер заказа и чистит корзину | S3 + phone fix #66 | Ready for human sign-off |
+| A5 | Нет Blocker-дефектов | Issues #62/#63 fixed | Ready for human sign-off |
+| A6 | Известные Low/gaps задокументированы в релизе | v1.0.0-rc.1 notes | Done (rc) |
 
 ## 3. Чек-лист приёмки процесса/документов
 
 | # | Критерий | Статус |
 |---|----------|--------|
-| B1 | ISSUE_TEMPLATE: задача, bug, change request | Pending |
-| B2 | AGENTS.md актуален | Pending |
-| B3 | Docs: communication, budget, quality, test, DoD, risk, change, performance, acceptance, closure, retrospective, final-report | Pending |
-| B4 | ≥2 полных Issue→PR→review→merge | Pending |
-| B5 | educational/zaochniki с manifest/links/audit | Pending |
-| B6 | Release v1.0.0 или rc | Pending |
+| B1 | ISSUE_TEMPLATE: задача, bug, change request | Done (ветка pack) |
+| B2 | AGENTS.md актуален | Done |
+| B3 | Docs: communication, budget, quality, test, DoD, risk, change, performance, acceptance, closure, retrospective, final-report | Done |
+| B4 | ≥2 полных Issue→PR→review→merge | Done (#65, #66) |
+| B5 | educational/zaochniki с manifest/links/audit | Done |
+| B6 | Release v1.0.0 или rc | Done (`v1.0.0-rc.1`) |
 
 ## 4. Решение
 

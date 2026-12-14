@@ -49,6 +49,12 @@ python3 -m http.server 8080
 
 ---
 
+## Заочные ЛР 4–6
+
+Демо-pack: [`educational/zaochniki/`](educational/zaochniki/) (ветка `cursor/zaochniki-labs-46-78af` до merge).  
+Не путать с `educational/lab01–05` (прежняя нумерация / PR #14).  
+Release candidate: https://github.com/nadkinlyu/flover/releases/tag/v1.0.0-rc.1
+
 ## Структура репозитория
 
 ```

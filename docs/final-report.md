@@ -24,9 +24,10 @@
 | Links | https://github.com/nadkinlyu/flover/blob/cursor/zaochniki-labs-46-78af/educational/zaochniki/links.md |
 | Project | https://github.com/users/nadkinlyu/projects/1 |
 | PR educational (очники, не трогать) | https://github.com/nadkinlyu/flover/pull/14 |
-| PR заочники | _(заполняется после открытия)_ |
-| Release | _(заполняется после публикации)_ |
-| Pages | https://nadkinlyu.github.io/flover/ _(после enable)_ |
+| PR заочники | https://github.com/nadkinlyu/flover/compare/main...cursor/zaochniki-labs-46-78af (открывается ManagePullRequest) |
+| Demo PRs | https://github.com/nadkinlyu/flover/pull/65 · https://github.com/nadkinlyu/flover/pull/66 (merged) |
+| Release | https://github.com/nadkinlyu/flover/releases/tag/v1.0.0-rc.1 |
+| Pages | https://nadkinlyu.github.io/flover/ _(404 до enable владельцем)_ |
 
 ## 3. Counts (обновлять по факту)
 
@@ -34,9 +35,9 @@
 |---------|----------|
 | Новые docs ЛР4–6 | 12 |
 | Issue templates | 3 (+ config) |
-| Demo PR cycles (merge) | ≥2 (баги) |
-| Screenshots zaochniki | см. manifest |
-| Owner-only ops | см. links.md |
+| Demo PR cycles (merge) | 2 (#65, #66) |
+| Screenshots zaochniki | 30 UI + 3 diagrams (см. manifest) |
+| Owner-only ops | см. educational/zaochniki/links.md |
 
 ## 4. Только владелец репозитория
 
