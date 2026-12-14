@@ -62,16 +62,13 @@ flover/
 │   ├── data.js               # каталог товаров (10 позиций)
 │   ├── cart.js               # localStorage-корзина
 │   └── app.js                # UI каталога / карточки / заказа
-├── docs/
-│   ├── project-charter.md    # устав (ЛР2)
-│   ├── team.md               # команда (ЛР2)
-│   ├── raci.md               # матрица RACI (ЛР2)
-│   ├── decisions.md          # журнал решений (ЛР2)
-│   ├── requirements.md       # требования (ЛР3)
-│   └── user-stories.md       # пользовательские истории (ЛР3)
-├── .github/workflows/        # вспомогательные workflow
+├── docs/                     # артефакты ЛР2–5 (устав, требования, WBS, CPM…)
+├── educational/              # скрины, диаграммы, manifest, audit (ЛР1–5)
+├── .github/workflows/        # lab + educational setup
 └── .gitignore
 ```
+
+Учебный pack: [`educational/README.md`](educational/README.md) · ссылки: [`educational/links.md`](educational/links.md)
 
 ---
 
@@ -100,30 +97,19 @@ flover/
 
 ### Project Board (создать вручную под аккаунтом nadkinlyu)
 
-Cloud Agent / `cursor[bot]` **не может** создать Projects v2 (нет scope `project`).  
-Сделайте один раз в UI (English):
+Cloud Agent / `cursor[bot]` **не может** создать Projects v2 (`createProjectV2` FORBIDDEN).  
+Полные шаги, поля и views: [`educational/links.md`](educational/links.md).
 
-1. Откройте https://github.com/nadkinlyu/flover → вкладка **Projects** → **New project**  
-   или https://github.com/users/nadkinlyu/projects?query=is%3Aopen → **New project**
-2. Название: `Flower Shop Lab Board`
-3. Шаблон Board; статусы колонок: **Backlog / Todo / In progress / Review / Done**
-4. Link repository `nadkinlyu/flover`, добавьте Issues `#2 #3 #5 #7 #9`
-5. Custom fields (Settings → Fields):
-   - **AI Role** (Single select): Analyst, Architect, Developer, QA, PM  
-   - **Priority** (Single select): P0, P1, P2, P3
-6. Вставьте URL доски сюда после создания: `_TBD — https://github.com/users/nadkinlyu/projects/N_`
+1. New project → **`Flover — Project Management`** → Board  
+2. Columns: **Backlog / Todo / In progress / Review / Done**  
+3. Link `nadkinlyu/flover`; add `[EDU]` Issues + WBS parent [#27](https://github.com/nadkinlyu/flover/issues/27)  
+4. Views: Board · Table **Requirements** (MoSCoW) · Roadmap **Project Schedule**  
+5. Project: https://github.com/users/nadkinlyu/projects/1 (Board / Requirements / Project Schedule)
 
-### Issues (открытые, milestone Initiation and Planning)
+### Milestones / WBS
 
-| # | Title | Labels |
-|---|-------|--------|
-| [#2](https://github.com/nadkinlyu/flover/issues/2) | Domain study: flower e-commerce context | analysis, management |
-| [#3](https://github.com/nadkinlyu/flover/issues/3) | Define project goals and success criteria | management |
-| [#5](https://github.com/nadkinlyu/flover/issues/5) | Team roles and RACI draft | management, analysis |
-| [#7](https://github.com/nadkinlyu/flover/issues/7) | Draft requirements and user stories | analysis, development |
-| [#9](https://github.com/nadkinlyu/flover/issues/9) | MVP delivery plan and board setup | management, architecture |
-
-**Milestone:** [Initiation and Planning](https://github.com/nadkinlyu/flover/milestone/1)
+- 6 учебных milestones (+ legacy Initiation and Planning): [milestones](https://github.com/nadkinlyu/flover/milestones)  
+- WBS hierarchy: parent [#27](https://github.com/nadkinlyu/flover/issues/27) + Sub-issues (≥25)
 
 ---
 
