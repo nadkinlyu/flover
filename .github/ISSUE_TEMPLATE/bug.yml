@@ -1,0 +1,66 @@
+name: Bug report
+description: Дефект MVP магазина или инфраструктуры GitHub
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Сообщение о **баге**. Предпочтительны воспроизводимые дефекты магазина Flover.
+  - type: textarea
+    id: summary
+    attributes:
+      label: Краткое описание
+      placeholder: Что сломано одним предложением
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Шаги воспроизведения
+      placeholder: |
+        1. Открыть …
+        2. Нажать …
+        3. Наблюдать …
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Ожидаемое поведение
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Фактическое поведение
+    validations:
+      required: true
+  - type: dropdown
+    id: severity
+    attributes:
+      label: Severity
+      options:
+        - Low
+        - Medium
+        - High
+        - Blocker
+      default: 1
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: Браузер / ОС / URL (local или Pages)
+      placeholder: Chrome, local python3 -m http.server
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Критерии приёмки исправления
+      placeholder: |
+        - [ ] Дефект не воспроизводится
+        - [ ] Регрессия каталога/корзины пройдена
+        - [ ] PR прошёл review
+    validations:
+      required: true
