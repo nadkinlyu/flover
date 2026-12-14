@@ -142,7 +142,7 @@
             <p class="checkout__total">Итого: <strong data-total>${window.formatPrice(window.FloverCart.total())}</strong></p>
             <form class="checkout__form" data-checkout>
               <label>Имя<input name="name" required placeholder="Анна" /></label>
-              <label>Телефон<input name="phone" required placeholder="+7 …" /></label>
+              <label>Телефон<input name="phone" type="tel" required pattern="^[+0-9][0-9\-\s()]{8,20}$" title="Укажите телефон: цифры, пробелы, +, скобки (9–21 символ)" placeholder="+7 900 000-00-00" /></label>
               <label>Адрес / комментарий<textarea name="address" rows="3" placeholder="Доставка завтра после 18:00"></textarea></label>
               <p class="hint">Оплата при получении. Онлайн-оплата в учебном MVP не подключена.</p>
               <button class="btn btn--primary" type="submit">Оформить заказ</button>
@@ -166,6 +166,11 @@
       const form = root.querySelector("[data-checkout]");
       form.addEventListener("submit", (e) => {
         e.preventDefault();
+        const phoneInput = form.querySelector('input[name="phone"]');
+        if (phoneInput && !phoneInput.checkValidity()) {
+          phoneInput.reportValidity();
+          return;
+        }
         const fd = new FormData(form);
         const orderId =
           "FL-" + Date.now().toString(36).toUpperCase().slice(-8);
