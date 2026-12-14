@@ -45,4 +45,5 @@
 ## Язык
 
 - UI магазина: русский.  
-- Issues / Labels / Project / скрины GitHub: английский UI предпочтителен для ЛР.
+- Issues / Labels / Project / скрины GitHub: английский UI предпочтителен для ЛР.  
+- Пояснения в docs/Issues/PR: русский рядом с EN-идентификаторами (**не** переименовывать Labels/views). См. `educational/glossary-ru.md`.
