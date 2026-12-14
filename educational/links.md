@@ -16,35 +16,18 @@
 - Example Done issue: https://github.com/nadkinlyu/flover/issues/22  
 - Example requirement issue: https://github.com/nadkinlyu/flover/issues/26  
 
-## Project (ручное создание — blocker для bot)
+## Project
 
-**Целевое имя:** `Flover — Project Management`  
-**URL:** *ещё нет* — `cursor[bot]` получает `FORBIDDEN` на `createProjectV2` для owner `nadkinlyu`.
+**Имя:** `Flover — Project Management`  
+**URL:** https://github.com/users/nadkinlyu/projects/1  
+**Views:**
+- Board: https://github.com/users/nadkinlyu/projects/1/views/1  
+- Requirements (table + MoSCoW/Priority/AI Role): https://github.com/users/nadkinlyu/projects/1/views/2  
+- Project Schedule (roadmap): https://github.com/users/nadkinlyu/projects/1/views/3  
 
-### Ручные шаги (владелец `nadkinlyu`)
-
-1. Войти как **nadkinlyu** → https://github.com/users/nadkinlyu/projects  
-2. **New project** → Board → title `Flover — Project Management`  
-3. Link repository `nadkinlyu/flover`  
-4. Status columns: **Backlog, Todo, In progress, Review, Done**  
-5. Custom fields:  
-   - AI Role (Single select): Analyst, Architect, Developer, Tester, DevOps, Reviewer  
-   - AI Executor (Text)  
-   - Priority (Single select): High, Medium, Low  
-   - Start date (Date), Deadline (Date)  
-   - Estimated time (Number), Actual time (Number)  
-   - Acceptance (Single select): Pending, Accepted, Rejected  
-   - MoSCoW (Single select): Must, Should, Could, Won't  
-   - WBS ID (Text), Duration days (Number), Dependencies (Text), Critical (Yes/No)  
-6. Views:  
-   - **Board** (default Kanban)  
-   - **Table** named `Requirements` (filter/group by MoSCoW / requirement issues)  
-   - **Table/Board** for WBS (Parent issue / Sub-issue progress if available)  
-   - **Roadmap** named `Project Schedule` (Start/Deadline + milestone markers)  
-7. Add existing Issues via Add item (URL). Разнести по статусам согласно `[EDU][Backlog|Todo|…]` в заголовках.  
-8. Не менять visibility закрытых проектов без разрешения.
-
-После создания вставьте URL Project сюда и в `audit-report.md`.
+**Status:** Backlog / Todo / In progress / Review / Done  
+**Custom fields:** AI Role, AI Executor, WBS ID, Dependencies, Estimated time, Actual time, Duration days, Start date, Deadline, Priority, Acceptance, MoSCoW, Critical  
+**Default repository:** `nadkinlyu/flover` · Issues разнесены по статусам согласно `[EDU][…]` тегам; AI Role/Priority/dates заполнены на ключевых items.
 
 ## Raw screenshot examples
 

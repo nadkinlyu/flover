@@ -32,7 +32,7 @@
 | Demo issues | ≥12 с явными `[EDU][Backlog/Todo/In progress/Review/Done]` |
 | WBS | 34 узла; parent #27 → sub-issues; листья с WBS ID/результатом/ролью/effort/deps |
 | Closed Done examples | #22 #23 #24 |
-| Project | **не создан** (см. blockers) |
+| Project | https://github.com/users/nadkinlyu/projects/1 — Board / Requirements / Project Schedule; fields + ≥10 items с AI Role/Priority |
 
 ### Диаграммы
 
@@ -62,8 +62,7 @@
 |-----------------|---------|-------------|
 | `lab01/01-signup.png` | GitHub **rate-limit / unusual activity** с IP агента на `/signup` | Снять у владельца: открыть https://github.com/signup в браузере, EN light, ≥1440×900 |
 | `02-email-verify`, `03-profile-settings`, `04-new-repository`, `06-edit-readme`, `07-commit-changes`, `09-new-issue`, `15-create-milestone`, `lab02/01-create-docs-file`, `lab05/01-create-milestone` | **Sign-in gate** — нет сессии владельца `nadkinlyu` в браузере агента | Войти как nadkinlyu и повторить операцию |
-| `16–20` Project screens, `lab04/08-wbs-project-view`, `lab05/08-roadmap-view` | **Project не существует**; bot `FORBIDDEN` на `createProjectV2` | Создать Project по `links.md`, затем снять Board / fields / Table Requirements / Roadmap Project Schedule |
-| Project custom fields (AI Role, MoSCoW, dates…) | Требуют Project | После создания Project |
+| Project screens `16–20`, `lab03/07–08`, `lab04/08`, `lab05/04/06/08` | **сняты** 2026-12-14 (EN light, 1440×900) с Project #1 | — |
 | Issue comments / close через cursor bot token | REST/GraphQL update/comment часто **403** | Статусы заложены в body при create; Done закрыт через Actions |
 
 Не подменялись: board ≠ список Issues; roadmap ≠ только milestones (для roadmap явно `project-missing`); sub-issues сняты с реальных parent pages (#27/#28).
