@@ -28,41 +28,33 @@
 
 | Объект | URL | Примечание |
 |--------|-----|------------|
-| Project #1 | https://github.com/users/nadkinlyu/projects/1 | Private / auth-gap без доступа |
-| Board | https://github.com/users/nadkinlyu/projects/1/views/1 | Существует (владелец) |
+| Project #1 | https://github.com/users/nadkinlyu/projects/1 | Private; скрины в pack |
+| Board | https://github.com/users/nadkinlyu/projects/1/views/1 | Существует |
 | Requirements | …/views/2 | Существует |
 | Schedule | …/views/3 | Существует |
-| Resources and Budget | _(создать)_ | Owner-only |
-| Risk Register | _(создать)_ | Owner-only |
-| Project Summary | _(создать)_ | Owner-only |
+| Resources and Budget | …/views/4+ (имя view) | Скрин ok (owner `0743ff6`) |
+| Risk Register | … | Скрин ok (owner) |
+| Project Summary | … | Скрин ok (owner) |
 | Release rc | https://github.com/nadkinlyu/flover/releases/tag/v1.0.0-rc.1 | Published |
 | Pages demo | https://nadkinlyu.github.io/flover/ | 404 until enable |
 | Actions | https://github.com/nadkinlyu/flover/actions | Static Checks на ветке pack |
 | PR #14 (не трогать lab01–05) | https://github.com/nadkinlyu/flover/pull/14 | Очный/прежний pack |
 
-## Только владелец (owner-ops)
+## Только владелец (owner-ops) — остаток
 
-1. **Project views** — Resources and Budget, Risk Register, Project Summary (см. IDE-промпт ниже).  
-2. **Enable Pages** — Settings → Pages → Source: GitHub Actions (после merge `pages.yml`).  
-3. Закрыть probe Issue [#61](https://github.com/nadkinlyu/flover/issues/61) и при желании завершённые EDU.  
-4. Merge PR pack заочников, если требуется approval.  
-5. По желанию: сделать Project доступным для приглашённых исполнителей ЛР (visibility не менять без решения).  
-6. После merge: tag `v1.0.0` (не rc) при финальной приёмке.
+1. **Enable Pages** — Settings → Pages → Source: GitHub Actions (после merge `pages.yml`).  
+2. Закрыть probe Issue [#61](https://github.com/nadkinlyu/flover/issues/61) и при желании завершённые EDU.  
+3. Merge [#72](https://github.com/nadkinlyu/flover/pull/72), если требуется approval.  
+4. По желанию: доступ к Project для приглашённых (visibility не менять без решения).  
+5. После merge: tag `v1.0.0` (не rc) при финальной приёмке.  
+6. Опционально: переснять Risk Register / Project Summary одним окном без артефакта «полос», если защита требует идеальный кадр.
 
-### IDE-промпт владельцу (Project views)
+### IDE-промпт (опциональный re-capture)
 
 ```text
-Открой https://github.com/users/nadkinlyu/projects/1 (Flover — Project Management).
-Не меняй visibility без отдельного решения.
-Создай три view (имена точно):
-1) Resources and Budget — Table; покажи Title, Status, Priority, Estimated time, Actual time, Assignees; filter label management или поле AI Role.
-2) Risk Register — Table; покажи Title, Status, Priority; filter label risk; при отсутствии кастомных полей Severity/Likelihood добавь Single select Risk level: High/Medium/Low.
-3) Project Summary — Board или Table со Status Backlog/Todo/In progress/Review/Done; группировка по Status.
-Сделай скриншоты EN light ≥1440×900 и замени auth-gap файлы:
-educational/zaochniki/lab04/screenshots/10-resources-budget-view.png
-educational/zaochniki/lab05/screenshots/11-risk-register-view.png
-educational/zaochniki/lab06/screenshots/06-project-summary-view.png
-Обнови status в screenshot-manifest.csv с auth-gap на ok.
+Открой Project https://github.com/users/nadkinlyu/projects/1, EN light, окно ≥1440×900.
+Сними Resources and Budget / Risk Register / Project Summary одним кадром без тайлинга окна.
+Замени PNG в educational/zaochniki/lab04|05|06/screenshots/ и оставь status=ok в manifest.
 ```
 
 ## Сокращённый курс ЛР 1–3

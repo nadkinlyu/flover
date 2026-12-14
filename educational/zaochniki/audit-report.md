@@ -21,17 +21,17 @@
 | Actions под static Flover | Done (`static-checks.yml`, `pages.yml`) |
 | Pages | Workflow готов; site 404 до enable владельцем |
 | Release v1.0.0 или rc | Done `v1.0.0-rc.1` |
-| Project views Budget/Risk/Summary | Blocked API/auth → owner-ops + IDE-промпт |
-| Скрины EN light ≥1440×900 | Done (width 1440); auth-gaps помечены |
+| Project views Budget/Risk/Summary | Owner capture `0743ff6` → manifest ok |
+| Скрины EN light ≥1440×900 | Done (Project views 1440×900); Pages still not-found |
 | Магазин не сломан | Bugfixes merged to main; pack не ломает UI |
 
 ## Скриншоты (сводка)
 
 | Lab | ok | auth-gap | not-found | generated-diagram |
 |-----|----|----------|-----------|-------------------|
-| 04 | 9 | 1 (Budget view) | 0 | 1 |
-| 05 | 10 | 1 (Risk view) | 1 (Pages) | 1 |
-| 06 | 7 | 1 (Summary view) | 0 | 1 |
+| 04 | 10 | 0 | 0 | 1 |
+| 05 | 11 | 0 | 1 (Pages) | 1 |
+| 06 | 8 | 0 | 0 | 1 |
 
 Manifest: [`screenshot-manifest.csv`](screenshot-manifest.csv).
 
@@ -41,10 +41,10 @@ Manifest: [`screenshot-manifest.csv`](screenshot-manifest.csv).
 2. Bug #63 → PR #66 → educational review comment → **merged** (phone validation).  
 3. CR #64 Pages — docs + workflow; enable Settings = owner.
 
-## Blockers / owner-only
+## Blockers / owner-only (остаток)
 
-См. [`links.md`](links.md) § «Только владелец». Integration token: нет mutate Projects; close Issue 403; Pages settings недоступны без сессии владельца.
+См. [`links.md`](links.md). Осталось: Enable Pages; закрыть probe #61; по желанию переснять Risk/Summary, если на защите заметен артефакт захвата (узкие вертикальные полосы). Project views уже в pack.
 
 ## Критерий готовности pack
 
-Другой исполнитель по ссылке на репозиторий + `educational/zaochniki/` собирает иллюстрированные ЛР 4–6 без самостоятельной съёмки GitHub, кроме трёх Project views и живого Pages (зафиксированы как gap с ручными шагами).
+Другой исполнитель по ссылке на репозиторий + `educational/zaochniki/` собирает иллюстрированные ЛР 4–6 без самостоятельной съёмки GitHub; живой Pages URL — после enable владельцем (`12-pages.png` = not-found до этого).
