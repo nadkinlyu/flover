@@ -42,7 +42,7 @@ window.FLOVER_PRODUCTS = [
     description:
       "Фаленопсис в матовом керамическом кашпо. Долговечный подарок для дома и офиса.",
     color: "#6b5b95",
-    emoji: "orchid",
+    emoji: "🌺",
   },
   {
     id: "tulip-spring",

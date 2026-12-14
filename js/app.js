@@ -35,7 +35,7 @@
         (p) => `
       <article class="card-product" style="--accent:${p.color}">
         <a class="card-product__media" href="product.html?id=${encodeURIComponent(p.id)}" aria-label="${p.name}">
-          <span class="card-product__emoji" aria-hidden="true">${p.emoji === "orchid" ? "🌺" : p.emoji}</span>
+          <span class="card-product__emoji" aria-hidden="true">${p.emoji}</span>
         </a>
         <div class="card-product__body">
           <p class="card-product__cat">${p.category}</p>
@@ -72,7 +72,7 @@
     root.innerHTML = `
       <div class="product" style="--accent:${p.color}">
         <div class="product__media">
-          <span class="product__emoji" aria-hidden="true">${p.emoji === "orchid" ? "🌺" : p.emoji}</span>
+          <span class="product__emoji" aria-hidden="true">${p.emoji}</span>
         </div>
         <div class="product__info">
           <p class="card-product__cat">${p.category}</p>
@@ -123,7 +123,7 @@
                 (l) => `
               <li class="cart-item" data-id="${l.product.id}">
                 <div class="cart-item__media" style="--accent:${l.product.color}">
-                  <span aria-hidden="true">${l.product.emoji === "orchid" ? "🌺" : l.product.emoji}</span>
+                  <span aria-hidden="true">${l.product.emoji}</span>
                 </div>
                 <div class="cart-item__info">
                   <a href="product.html?id=${l.product.id}"><strong>${l.product.name}</strong></a>
