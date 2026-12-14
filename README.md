@@ -104,7 +104,7 @@ Cloud Agent / `cursor[bot]` **не может** создать Projects v2 (`cre
 2. Columns: **Backlog / Todo / In progress / Review / Done**  
 3. Link `nadkinlyu/flover`; add `[EDU]` Issues + WBS parent [#27](https://github.com/nadkinlyu/flover/issues/27)  
 4. Views: Board · Table **Requirements** (MoSCoW) · Roadmap **Project Schedule**  
-5. URL после создания: `_TBD_`
+5. Project: https://github.com/users/nadkinlyu/projects/1 (Board / Requirements / Project Schedule)
 
 ### Milestones / WBS
 

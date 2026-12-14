@@ -65,7 +65,7 @@
 | Project screens `16–20`, `lab03/07–08`, `lab04/08`, `lab05/04/06/08` | **сняты** 2026-12-14 (EN light, 1440×900) с Project #1 | — |
 | Issue comments / close через cursor bot token | REST/GraphQL update/comment часто **403** | Статусы заложены в body при create; Done закрыт через Actions |
 
-Не подменялись: board ≠ список Issues; roadmap ≠ только milestones (для roadmap явно `project-missing`); sub-issues сняты с реальных parent pages (#27/#28).
+Не подменялись: board ≠ список Issues; roadmap = view **Project Schedule** (не список milestones); sub-issues сняты с реальных parent pages (#27/#28).
 
 ## 5. Theme / language
 
@@ -85,8 +85,8 @@ curl -sI "https://raw.githubusercontent.com/nadkinlyu/flover/cursor/educational-
 
 Ожидается `HTTP/2 200` и `content-type: image/png`.
 
-## 8. Blockers для координатора / владель
+## 8. Blockers / остаток
 
-1. **Создать Project** «Flover — Project Management» под аккаунтом nadkinlyu (+ поля и views).  
-2. Доснять скрины signup/settings/edit/new milestone/Project UI в сессии владельца.  
-3. (Опционально) Merge PR #14 в `main`, чтобы raw-ссылки были на `main`.  
+1. ~~Project~~ — **снято**: https://github.com/users/nadkinlyu/projects/1 (Board / Requirements / Project Schedule). Project **private** (lock); visibility не менялась без разрешения.  
+2. Часть auth-only скринов ЛР1/2/5 всё ещё sign-in gate / signup rate-limit (см. §4) — не критично при наличии реальных Project-скринов.  
+3. (Опционально) Merge PR #14 в `main` для raw URL на `main`.  
